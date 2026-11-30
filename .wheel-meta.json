@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1037,
+  "structure": "umbrella",
+  "slug": "retainingwallcontractorsnearme-111",
+  "project": "retaining-wall-installation-planning-guide-32c90f1e65baf1029303",
+  "parent_t1_ref": "retainingwallcontractorsnearme-155",
+  "node_role": "feeder",
+  "money_target": "retainingwallcontractorsnearme.com",
+  "primary_kw": "retaining wall installation planning guide",
+  "intended_url": "https://sitesau.github.io/retainingwallcontractorsnearme-111/",
+  "tier": "T2",
+  "writeback_nonce": "2f88c60b18812958",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/retaining-wall-installation-5de524c54250cfd5e0dfd0148831cd1ab72/",
+      "anchor": "Retaining Wall Installation: A Guide to Project Scoping",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
